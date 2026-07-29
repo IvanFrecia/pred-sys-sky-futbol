@@ -10,7 +10,7 @@ Please **do not** open a public GitHub issue for security problems.
 
 Instead, report privately via one of:
 
-- [GitHub Security Advisories](https://github.com/IvanFrecia/pred-sys-sky/security/advisories/new) (preferred once the repo exists)
+- [GitHub Security Advisories](https://github.com/IvanFrecia/pred-sys-sky-futbol/security/advisories/new) (preferred)
 - Or contact the maintainer through the profile listed on [github.com/IvanFrecia](https://github.com/IvanFrecia)
 
 Include:

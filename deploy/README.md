@@ -45,7 +45,7 @@ No organization-specific accounts are required or assumed by this public repo.
 ```bash
 # from repo root — generate reports first if you need baked artifacts
 python -m src.cli run
-docker build -t pred-sys-sky:local .
+docker build -t pred-sys-sky-futbol:local .
 ```
 
 Again: **local CLI + optional web host is the supported path.**

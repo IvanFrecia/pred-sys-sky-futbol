@@ -39,8 +39,8 @@ Educational / research software. **Not** betting or investment advice.
 ## Quick start (local)
 
 ```bash
-git clone https://github.com/IvanFrecia/pred-sys-sky.git
-cd pred-sys-sky
+git clone https://github.com/IvanFrecia/pred-sys-sky-futbol.git
+cd pred-sys-sky-futbol
 
 python3 -m venv .venv
 source .venv/bin/activate   # Windows: .venv\Scripts\activate
@@ -149,7 +149,7 @@ A `Dockerfile` exists for container experiments. **This project was developed an
 
 ```bash
 # example — build locally if you want; not required
-docker build -t pred-sys-sky:local .
+docker build -t pred-sys-sky-futbol:local .
 ```
 
 ---
