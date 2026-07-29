@@ -36,7 +36,7 @@ cd web && npm ci && npm run dev:host
 
 ## Code of conduct
 
-Be respectful. Harassment or bad-faith contributions will be rejected. For security issues, see [SECURITY.md](SECURITY.md).
+Please read [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md). Harassment or bad-faith contributions will be rejected. For security issues, see [SECURITY.md](SECURITY.md).
 
 ## License
 

@@ -21,6 +21,9 @@ Homepage = "https://github.com/IvanFrecia/pred-sys-sky-futbol"
 Repository = "https://github.com/IvanFrecia/pred-sys-sky-futbol"
 Issues = "https://github.com/IvanFrecia/pred-sys-sky-futbol/issues"
 
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
 [project.scripts]
 pred-sky = "src.cli:main"
 

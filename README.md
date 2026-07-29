@@ -2,6 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
+[![CI](https://github.com/IvanFrecia/pred-sys-sky-futbol/actions/workflows/ci.yml/badge.svg)](https://github.com/IvanFrecia/pred-sys-sky-futbol/actions/workflows/ci.yml)
 
 Beacon-anchored **predictive system** for football **ratings (float)**, **outcomes (binary/multi)**, and **financial potential** — a productized CLI with timestamped live snapshots and an optional local web host.
 
@@ -192,6 +193,7 @@ If you maintain one of these tools: this repo is a small thank-you note in the f
 ## Contributing & security
 
 - [CONTRIBUTING.md](CONTRIBUTING.md) — how to help  
+- [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) — community standards  
 - [SECURITY.md](SECURITY.md) — private vulnerability reports  
 
 ---
