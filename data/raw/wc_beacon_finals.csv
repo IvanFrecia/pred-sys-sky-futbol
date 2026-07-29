@@ -1,0 +1,11 @@
+year,winner,runner_up,score,pens,notes,beacon_tags
+2022,ARG,FRA,3-3,1,Argentina won on penalties,B_WC2022_FINAL|defending_champ_later
+2018,FRA,CRO,4-2,0,France control + quality,final
+2014,GER,ARG,1-0,0,Extra time winner,final|low_score
+2010,ESP,NED,1-0,0,Spain last title,B_WC2010_ESP|control
+2006,ITA,FRA,1-1,1,Pens after Zidane red,pens
+2002,BRA,GER,2-0,0,Brazil,final
+1998,FRA,BRA,3-0,0,Host winner,final
+1994,BRA,ITA,0-0,1,Pens,pens|low_score
+1990,FRG,ARG,1-0,0,Low event final,low_score
+1986,ARG,FRG,3-2,0,Maradona era,star

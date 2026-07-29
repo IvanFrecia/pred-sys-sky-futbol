@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+:root {
+  --background: #020617;
+  --foreground: #f1f5f9;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+}
+
+/* Screen-reader only utility (a11y) */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+.focus\:not-sr-only:focus {
+  position: static;
+  width: auto;
+  height: auto;
+  padding: inherit;
+  margin: inherit;
+  overflow: visible;
+  clip: auto;
+  white-space: normal;
+}
+
+code {
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+}
+
+/* minimal prose for markdown without @tailwindcss/typography package */
+.prose h1 {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin: 1rem 0 0.5rem;
+  color: #e0f2fe;
+}
+.prose h2 {
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin: 1rem 0 0.4rem;
+  color: #a5f3fc;
+}
+.prose h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0.85rem 0 0.35rem;
+  color: #cbd5e1;
+}
+.prose p,
+.prose li {
+  margin: 0.35rem 0;
+  line-height: 1.55;
+  color: #cbd5e1;
+}
+.prose ul {
+  padding-left: 1.25rem;
+  list-style: disc;
+}
+.prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.75rem 0;
+  font-size: 0.75rem;
+}
+.prose th,
+.prose td {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 0.35rem 0.5rem;
+  text-align: left;
+}
+.prose th {
+  background: rgba(34, 211, 238, 0.08);
+  color: #a5f3fc;
+}
+.prose code {
+  background: rgba(0, 0, 0, 0.4);
+  padding: 0.1rem 0.3rem;
+  border-radius: 0.25rem;
+  font-size: 0.85em;
+}
+.prose pre {
+  background: rgba(0, 0, 0, 0.45);
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  overflow-x: auto;
+  font-size: 0.75rem;
+}
+.prose blockquote {
+  border-left: 3px solid rgba(34, 211, 238, 0.4);
+  padding-left: 0.75rem;
+  color: #94a3b8;
+  margin: 0.5rem 0;
+}

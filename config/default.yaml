@@ -1,0 +1,31 @@
+# Pred_sys_sKy product config — swap sport packs without code changes
+system: Pred_sys_sKy
+version: "0.1.0"
+
+window:
+  start_utc: "2026-07-19T06:39:59Z"
+  end_utc: "2026-07-19T14:39:59Z"
+  kickoff_utc: "2026-07-19T19:00:00Z"
+
+match:
+  id: WC2026-M104-FINAL
+  team_a: ESP
+  team_b: ARG
+  stage: Final
+
+ensemble:
+  # Live policy when history_source == synthetic
+  w_m0: 0.55
+  w_market: 0.25
+  w_ml_residual: 0.12
+  w_beacon: 0.08
+  ml_cap_pp: 0.06
+  format_shrink: 0.08
+
+models:
+  promote_lstm: false
+  promote_transformer: false
+
+report:
+  sections: [A, B, C, D, E, F, G, H, I, J]
+  disclaimer: "Analytical only — not betting advice."

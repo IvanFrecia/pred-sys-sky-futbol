@@ -1,0 +1,28 @@
+[project]
+name = "pred-sys-sky"
+version = "0.1.0"
+description = "Pred_sys_sKy — beacon-anchored predictive system for ratings, outcomes, and financial potential"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Ivan Frecia", email = "ivanfrecia@users.noreply.github.com" }]
+dependencies = [
+  "numpy>=1.26",
+  "pandas>=2.0",
+  "scikit-learn>=1.4",
+  "scipy>=1.11",
+  "matplotlib>=3.8",
+  "pyyaml>=6.0",
+  "fpdf2>=2.8",
+]
+
+[project.urls]
+Homepage = "https://github.com/IvanFrecia/pred-sys-sky"
+Repository = "https://github.com/IvanFrecia/pred-sys-sky"
+Issues = "https://github.com/IvanFrecia/pred-sys-sky/issues"
+
+[project.scripts]
+pred-sky = "src.cli:main"
+
+[tool.uv]
+package = false

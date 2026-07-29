@@ -1,0 +1,17 @@
+web/node_modules
+web/.next
+.venv
+**/__pycache__
+**/*.pyc
+.git
+**/.git
+web/node_modules/**
+*.md
+!CORE_IDEA.md
+!PLAN_FULL_DATA_REPORT.md
+!docs/**
+deploy/*.local
+.env
+.env.*
+**/*-key.json
+**/*.pem
